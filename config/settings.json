@@ -1,0 +1,4 @@
+{
+  "base_url": "https://api.gbif.org/v1",
+  "output_dir": "data/raw/species"
+}
