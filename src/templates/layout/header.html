@@ -1,0 +1,73 @@
+<header class="site-header">
+  <div class="topbar">
+    <div class="topbar-left">
+      <img class="logo logo-rep" src="{{ url_for('static', filename='img/logo-republique.svg') }}" alt="République Française">
+      <img class="logo logo-ofb" src="{{ url_for('static', filename='img/logo-ofb.svg') }}" alt="Office français de la biodiversité">
+      <span class="site-name">Office français de la biodiversité</span>
+    </div>
+
+    <div class="topbar-right">
+      <a class="top-link" href="#">Presse</a>
+      <a class="top-link" href="#">Événements</a>
+      <a class="top-link" href="#">Actualités</a>
+      <a class="top-link" href="#">Documentation</a>
+      <a class="top-link" href="#">Nos sites</a>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <ul class="nav-list" data-nav>
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">L’Office</a>
+        <ul class="dropdown">
+          <li><a href="#">Missions</a></li>
+          <li><a href="#">Organisation</a></li>
+          <li><a href="#">Chiffres clés</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">La biodiversité</a>
+        <ul class="dropdown">
+          <li><a href="/les-especes">Les espèces</a></li>
+          <li><a href="#">Habitat</a></li>
+          <li><a href="#">Protection</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">Dans les territoires</a>
+        <ul class="dropdown">
+          <li><a href="#">Carte</a></li>
+          <li><a href="#">Agences</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">Agir</a>
+        <ul class="dropdown">
+          <li><a href="#">Guides</a></li>
+          <li><a href="#">Bonnes pratiques</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="#" class="nav-link">Ressources</a>
+        <ul class="dropdown">
+          <li><a href="#">Publications</a></li>
+          <li><a href="#">Données</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <form class="search" action="#" method="get">
+        <input name="q" type="search" placeholder="Recherche" aria-label="Recherche">
+        <button type="submit">🔎</button>
+      </form>
+      <a class="btn-user" href="#">Vous êtes</a>
+    </div>
+  </nav>
+</header>

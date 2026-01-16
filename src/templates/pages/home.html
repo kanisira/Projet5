@@ -1,0 +1,57 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>Découvrez la Biodiversité</h1>
+    <p class="subtitle">Explorez les espèces de faune et flore de France</p>
+    <a href="/species" class="btn btn-primary">Voir les espèces</a>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" id="bird-count">0</div>
+        <div class="stat-label">Espèces d'oiseaux</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="species-count">0</div>
+        <div class="stat-label">Espèces GBIF</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">24/7</div>
+        <div class="stat-label">Données en temps réel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content">
+  <div class="container">
+    <h2>À propos</h2>
+    <p>Cette plateforme rassemble des données sur la biodiversité française en provenance de multiples sources :</p>
+    <ul>
+      <li><strong>GBIF</strong> : Global Biodiversity Information Facility</li>
+      <li><strong>iNaturalist</strong> : Observations de la communauté</li>
+      <li><strong>LPO</strong> : Ligue pour la Protection des Oiseaux</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+  // Charger les statistiques
+  fetch('/api/birds')
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById('bird-count').textContent = data.length || 0;
+    });
+
+  fetch('/api/gbif')
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById('species-count').textContent = data.length || 0;
+    });
+</script>
+{% endblock %}

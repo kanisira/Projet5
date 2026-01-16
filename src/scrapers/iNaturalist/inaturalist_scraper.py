@@ -99,6 +99,11 @@ class INaturalistScraper(BaseScraper):
                     continue
 
                 full_url = f"{self.base_url}{href}"
+                # Extract observation_id from URL
+                observation_id = None
+                match_id = re.search(r"/observations/(\d+)", href)
+                if match_id:
+                    observation_id = match_id.group(1)
 
                 # Image URL dans le style: background-image: url("...")
                 image_url = None
@@ -127,6 +132,7 @@ class INaturalistScraper(BaseScraper):
                         scientific_name = sciname_tag.get_text(strip=True)
 
                 extracted_items.append({
+                    "observation_id": observation_id,
                     "common_name": common_name,
                     "scientific_name": scientific_name,
                     "url_fiche": full_url,

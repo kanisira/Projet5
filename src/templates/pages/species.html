@@ -1,0 +1,24 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+  <section class="hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d’ariane">
+        {% for label, url in breadcrumbs %}
+          {% if loop.last %}
+            <span>{{ label }}</span>
+          {% else %}
+            <a href="{{ url }}">{{ label }}</a>
+            <span class="sep">›</span>
+          {% endif %}
+        {% endfor %}
+      </nav>
+
+      <h1 class="hero-title">{{ page_title }}</h1>
+    </div>
+  </section>
+
+  <section class="container content">
+    <p>Ici, ton contenu “Les espèces” (liste, cartes, filtres, etc.).</p>
+  </section>
+{% endblock %}

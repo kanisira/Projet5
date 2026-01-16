@@ -1,0 +1,26 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main large bubble (bottom right) -->
+  <g>
+    <rect x="35" y="55" width="55" height="35" rx="10" fill="#0f2b4e" stroke="none"/>
+    <!-- Tail pointer -->
+    <polygon points="30,75 35,70 35,80" fill="#0f2b4e"/>
+    
+    <!-- Dots in main bubble -->
+    <circle cx="48" cy="72" r="2.5" fill="#ffffff"/>
+    <circle cx="58" cy="72" r="2.5" fill="#ffffff"/>
+    <circle cx="68" cy="72" r="2.5" fill="#ffffff"/>
+  </g>
+  
+  <!-- Small bubble 1 (top right) -->
+  <g>
+    <circle cx="65" cy="28" r="8" fill="#ffffff" stroke="#0b1b2b" stroke-width="1.2"/>
+    <circle cx="73" cy="31" r="3" fill="#ffffff" stroke="#0b1b2b" stroke-width="0.8"/>
+    <circle cx="79" cy="28" r="2" fill="#ffffff" stroke="#0b1b2b" stroke-width="0.8"/>
+  </g>
+  
+  <!-- Small bubble 2 (left of main) -->
+  <g>
+    <circle cx="50" cy="42" r="7" fill="#ffffff" stroke="#0b1b2b" stroke-width="1.2"/>
+    <circle cx="57" cy="45" r="2.5" fill="#ffffff" stroke="#0b1b2b" stroke-width="0.8"/>
+  </g>
+</svg>

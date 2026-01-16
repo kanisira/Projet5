@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ page_title }} | Mon site</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+  {% include "layout/header.html" %}
+
+  <main id="content">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "layout/footer.html" %}
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <!-- Floating Chatbot (closed by default) -->
+<div class="chatbot">
+  <button class="chatbot-fab" type="button" aria-label="Ouvrir le chatbot" aria-expanded="false">
+    <img src="{{ url_for('static', filename='img/chatbot.svg') }}" alt="AI Chatbot">
+  </button>
+
+  <section class="chatbot-panel" role="dialog" aria-label="Chatbot IA" aria-hidden="true">
+    <header class="chatbot-header">
+      <strong>AI Chatbot</strong>
+      <button class="chatbot-close" type="button" aria-label="Fermer">✕</button>
+    </header>
+
+    <div class="chatbot-messages" aria-live="polite">
+      <div class="chatbot-bubble bot">Bonjour 👋 Pose ta question.</div>
+    </div>
+
+    <form class="chatbot-form">
+      <input class="chatbot-input" type="text" placeholder="Écris ton message…" />
+      <button class="chatbot-send" type="submit">Envoyer</button>
+    </form>
+  </section>
+</div>
+
+</body>
+</html>
